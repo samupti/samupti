@@ -1,6 +1,6 @@
 <!--
 **samupti/samupti** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
+-->
 Hello, My name is Samuel Uptigrove.
 
 - 🔭 I’m currently working on my personal website
